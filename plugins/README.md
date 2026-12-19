@@ -352,6 +352,14 @@ Convert VS Code themes to Figma color libraries, create new themes via JSON, and
 
 ---
 
+#### OpenFigma MCP
+
+[SOURCE CODE](https://github.com/mishafyi/OpenFigma-MCP) · [MIT](https://github.com/mishafyi/OpenFigma-MCP/blob/main/LICENSE)
+
+A plugin and MCP server that let AI coding agents such as Claude Code and Cursor read and edit Figma and FigJam files, each open file in its own session.
+
+---
+
 #### Tailwind CSS
 
 [SOURCE CODE](https://github.com/impulse/tailwindcss-figma-plugin) · [PLUGIN](https://www.figma.com/community/plugin/738806869514947558/Tailwind-CSS) · [MIT](https://github.com/ecklf/tailwindcss-figma-plugin/blob/main/LICENSE)
