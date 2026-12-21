@@ -148,6 +148,13 @@ Authors Figma Slides decks — creating and reordering slides, adding text and s
 
 A skill for bulk-capturing many live web app pages into Figma simultaneously using generate_figma_design and Chrome DevTools MCP. Opens all tabs in parallel and polls all capture IDs at once — no manual clicking required.
 
+#### screenhawk-to-figma
+
+[SOURCE CODE](https://github.com/trollwick/screenhawk/tree/main/skills/screenhawk-to-figma) · [MIT](https://github.com/trollwick/screenhawk/blob/main/LICENSE)
+**MCP Tools:** `whoami` `create_new_file` `html_to_figma` `get_screenshot` `generate_figma_design`
+
+A skill that puts a finished page, dashboard or app screen from the Screenhawk template library on the canvas as editable layers, with real text and auto layout. It prepares the page's HTML first, then captures or converts it, depending on the user's plan and client. Needs the Screenhawk MCP server.
+
 ---
 
 **[⬆ Back to TOC](#table-of-contents)**
